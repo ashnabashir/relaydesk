@@ -1,0 +1,42 @@
+{
+  "main_screens_loaded": [
+    "Service desk",
+    "Dashboard",
+    "Equipment",
+    "Diagnostics",
+    "Bench plans",
+    "Loaner fleet",
+    "Environment",
+    "Tasks",
+    "Team",
+    "Activity",
+    "Reports",
+    "Operations",
+    "Settings"
+  ],
+  "repair_intake_created": true,
+  "stage_change_and_history_verified": true,
+  "save_reload_verified": true,
+  "clean_demo_reset_reload_verified": true,
+  "purchase_register_views_checked": [
+    "List",
+    "Board",
+    "Calendar",
+    "Insights"
+  ],
+  "register_creation_forms_checked": [
+    "Technical access planning",
+    "Equipment intake proposals",
+    "Replacement value reviews",
+    "Protective enclosure reviews",
+    "Equipment decision records",
+    "Service photo jobs",
+    "Documentation improvements",
+    "Purchase requisitions"
+  ],
+  "remaining_register_browser_checks": "Not completed: browser connection interrupted during extended batch; all 28 definitions and record workflows passed automated tests.",
+  "mobile_width": 390,
+  "mobile_scroll_width": 390,
+  "mobile_navigation_verified": true,
+  "console_errors_or_warnings_on_final_preview": []
+}
